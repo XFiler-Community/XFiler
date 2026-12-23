@@ -63,7 +63,7 @@ yet, so SmartScreen may warn you: click **More info → Run anyway**.
 - **A workspace that fits the job.** Spaces for separate contexts, up to nine panes
   in any grid, pinned folders and tabs that tidy themselves up.
 - **The file-manager basics.** Search by name and contents, quick preview, archives
-  as folders, batch rename, undo, folder sizes and a size map.
+  as folders, batch rename, undo and folder sizes.
 - **Your language.** The interface is available in 13 languages.
 
 Cloud drives open as folders inside X-Filer. They are not mounted as system drives,
@@ -126,7 +126,7 @@ SFTP, FTP, WebDAV, S3 и SMB. Клиенты синхронизации не н�
 
 Файлы можно копировать между облаками, а Яндекс Диск и Dropbox умеют забирать их из
 другого облака сами, минуя компьютер. Ещё в X-Filer есть пространства, до девяти
-панелей, поиск, быстрый просмотр, архивы как папки и карта размеров.
+панелей, поиск, быстрый просмотр, архивы как папки и размеры папок.
 
 **Сейчас идёт публичная бета.** Скачать можно на
 [x-filer.com](https://x-filer.com/ru/download/?utm_source=github&utm_medium=xfiler_repo&utm_campaign=download_ru)
